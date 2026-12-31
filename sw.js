@@ -1,12 +1,12 @@
 /* FS SYS shell SW — generated; do not edit */
-const CACHE_NAME = "fs-sys-shell-19.11.2026, 22:40 UTC";
+const CACHE_NAME = "fs-sys-shell-31.12.2026, 14:13 UTC";
 const PRECACHE = [
   "/FS_SYS_CUSTOM/index.html",
   "/FS_SYS_CUSTOM/manifest.webmanifest",
   "/FS_SYS_CUSTOM/icons/icon-192.png",
   "/FS_SYS_CUSTOM/icons/icon-512.png",
-  "/FS_SYS_CUSTOM/chunk-r02t6wf0.js",
-  "/FS_SYS_CUSTOM/chunk-z4tczwrs.css"
+  "/FS_SYS_CUSTOM/chunk-sq4h8y2w.js",
+  "/FS_SYS_CUSTOM/chunk-fqf09jvb.css"
 ];
 const STATIC_EXT = /\.(?:js|css|png|svg|webmanifest|ico|woff2?)$/i;
 
